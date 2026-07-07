@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Laporan Tugas AI | J19 Omah Ngemie'l</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Poppins,sans-serif;
+}
+
+body{
+background:#f5fffd;
+color:#123;
+}
+
+header{
+background:linear-gradient(135deg,#0f766e,#14b8a6);
+padding:60px 20px;
+text-align:center;
+color:white;
+}
+
+header h1{
+font-size:42px;
+}
+
+header p{
+margin-top:15px;
+font-size:18px;
+}
+
+.container{
+width:90%;
+max-width:1100px;
+margin:auto;
+}
+
+.card{
+
+background:white;
+border-radius:20px;
+padding:30px;
+margin:35px 0;
+box-shadow:0 10px 30px rgba(0,0,0,.08);
+
+}
+
+h2{
+color:#0f766e;
+margin-bottom:20px;
+}
+
+img{
+width:100%;
+border-radius:18px;
+}
+
+.step{
+
+padding:15px;
+margin-bottom:12px;
+background:#ecfdf5;
+border-left:6px solid #14b8a6;
+border-radius:10px;
+
+}
+
+footer{
+
+background:#0f766e;
+padding:30px;
+text-align:center;
+color:white;
+margin-top:50px;
+
+}
+
+.btn{
+
+display:inline-block;
+margin-top:25px;
+background:#14b8a6;
+color:white;
+padding:15px 35px;
+border-radius:50px;
+text-decoration:none;
+font-weight:bold;
+
+}
+
+.btn:hover{
+
+background:#0f766e;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<h1>J19 Omah Ngemie'l</h1>
+
+<p>Laporan Tugas AI For Promotion Concept</p>
+
+<a href="#laporan" class="btn">Lihat Laporan</a>
+
+</header>
+
+<div class="container">
+
+<div class="card">
+
+<h2>Cover</h2>
+
+<img src="cover.jpg">
+
+</div>
+
+<div class="card" id="laporan">
+
+<h2>Pendahuluan</h2>
+
+<p>
+
+Artificial Intelligence (AI) membantu UMKM membuat konten promosi dan edukasi secara lebih cepat, menarik, dan profesional.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>Prompt AI</h2>
+
+<div class="step">
+
+Buat desain Instagram ukuran 1080x1350 dengan tema edukasi menggunakan warna hijau tosca dan putih sesuai identitas J19 Omah Ngemie'l.
+
+</div>
+
+</div>
+
+<div class="card">
+
+<h2>Konten Edukasi</h2>
+
+<div class="step">✔ Menggunakan bahan berkualitas.</div>
+
+<div class="step">✔ Diproses secara higienis.</div>
+
+<div class="step">✔ Menggunakan keju asli premium.</div>
+
+<div class="step">✔ Kemasan rapat menjaga kerenyahan.</div>
+
+<div class="step">✔ Diproduksi oleh UMKM terpercaya.</div>
+
+</div>
+
+<div class="card">
+
+<h2>Caption Instagram</h2>
+
+<p>
+
+Tahukah kamu?
+
+Camilan premium bukan hanya soal rasa tetapi juga kualitas bahan, proses produksi dan kemasan.
+
+J19 Omah Ngemie'l menghadirkan Biji Ketapang Keju Premium dengan kualitas terbaik.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>Langkah Kerja</h2>
+
+<div class="step">1. Menentukan tema.</div>
+
+<div class="step">2. Membuat Prompt AI.</div>
+
+<div class="step">3. Membuat desain AI.</div>
+
+<div class="step">4. Upload ke Instagram.</div>
+
+<div class="step">5. Screenshot hasil.</div>
+
+<div class="step">6. Simpan PDF.</div>
+
+<div class="step">7. Upload ke Google Drive.</div>
+
+<div class="step">8. Kirim Link.</div>
+
+</div>
+
+<div class="card">
+
+<h2>Kesimpulan</h2>
+
+<p>
+
+AI membantu UMKM meningkatkan kualitas promosi sehingga proses branding menjadi lebih cepat, hemat biaya, dan profesional.
+
+</p>
+
+</div>
+
+</div>
+
+<footer>
+
+<h3>J19 Omah Ngemie'l</h3>
+
+<p>Renyah • Gurih • Keju Melimpah</p>
+
+<p>
+
+@bank_indonesia_jakarta • @asppendo • @ahhanifudin • @buanasuhurdin
+
+</p>
+
+</footer>
+
+</body>
+</html>
